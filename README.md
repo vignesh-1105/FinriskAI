@@ -2,7 +2,27 @@
 
 **Full title:** An AI-Based System for Analyzing Financial Profiles and Providing Transparent Risk Assessments.
 
-This is the backend for Member 1's module. It:
+# What is FinRisk AI?
+
+Most financial tools give you a score or a label like "fair" or "high
+risk" without explaining why. FinRisk AI is a team project that aims to
+explain a person's financial position in plain language.
+
+You enter your income, expenses, loan payments, savings and credit
+score. The system checks the inputs and calculates key figures such as
+the expense ratio, debt-to-income ratio and how many months your
+savings would last. The full project is designed so that AI agents then
+explain the result, with every number traceable to a calculation.
+
+# What this repository contains
+
+The backend module: it validates the input and calculates the metrics,
+and returns them as structured JSON through a small web API.
+
+*My role:* "I built this backend module with input
+validation, formulas, API and tests"
+
+**Built with:** Python, FastAPI, Pydantic, pytest
 
 1. Accepts a financial profile (income, expenses, loan payments, savings, credit score).
 2. Validates the input and rejects bad values with clear error messages.
